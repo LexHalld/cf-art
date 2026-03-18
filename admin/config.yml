@@ -1,0 +1,69 @@
+backend:
+  name: github
+  repo: LexHalld/cf-art
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "kurser"
+    label: "Kurser"
+    folder: "content/kurser"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Kursnamn", name: "title", widget: "string" }
+      - { label: "Ikon (emoji)", name: "icon", widget: "string", default: "🎨" }
+      - { label: "Beskrivning", name: "description", widget: "text" }
+      - { label: "Dag & tid", name: "schedule", widget: "string", hint: "T.ex. Lördagar, 10:00–13:00" }
+      - { label: "Pris", name: "price", widget: "string", hint: "T.ex. 1 500 kr / tillfälle" }
+
+  - name: "omdomen"
+    label: "Omdömen"
+    folder: "content/omdomen"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Citat", name: "quote", widget: "text" }
+      - { label: "Namn", name: "name", widget: "string" }
+      - { label: "Roll", name: "role", widget: "string", hint: "T.ex. Elev, Nybörjarkurs" }
+
+  - name: "nyheter"
+    label: "Nyheter / Blogg"
+    folder: "content/nyheter"
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Datum", name: "date", widget: "datetime" }
+      - { label: "Sammanfattning", name: "summary", widget: "text" }
+      - { label: "Innehåll", name: "body", widget: "markdown" }
+
+  - name: "sidor"
+    label: "Sidinnehåll"
+    files:
+      - label: "Om mig"
+        name: "om"
+        file: "content/pages/om.md"
+        fields:
+          - { label: "Rubrik", name: "title", widget: "string", default: "Om mig" }
+          - { label: "Foto", name: "photo", widget: "image", required: false }
+          - { label: "Text", name: "body", widget: "markdown" }
+
+      - label: "Kontaktinfo"
+        name: "kontakt"
+        file: "content/pages/kontakt.md"
+        fields:
+          - { label: "E-post", name: "email", widget: "string" }
+          - { label: "Plats", name: "location", widget: "string", default: "Stockholm, Sverige" }
+          - { label: "Instagram-länk", name: "instagram", widget: "string", required: false }
+          - { label: "Facebook-länk", name: "facebook", widget: "string", required: false }
+
+      - label: "Priser"
+        name: "priser"
+        file: "content/pages/priser.md"
+        fields:
+          - { label: "Pris enstaka", name: "price_single", widget: "string", default: "1 500 kr" }
+          - { label: "Pris 5-kort", name: "price_5", widget: "string", default: "6 500 kr" }
+          - { label: "Pris 10-kort", name: "price_10", widget: "string", default: "11 000 kr" }
