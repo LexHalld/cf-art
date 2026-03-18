@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CF Art — Konst & Kurser</title>
+  <meta name="description" content="CF Art — Måleri, konstprojekt och kurser. Välkommen att utforska konsten och boka din plats.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">CF Art</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Meny">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#om">Om mig</a></li>
+        <li><a href="#galleri">Galleri</a></li>
+        <li><a href="#kurser">Kurser</a></li>
+        <li><a href="#priser">Priser</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Välkommen till <span class="accent">CF Art</span></h1>
+      <p>Konst, kreativitet och inspiration — måleri från hjärtat.</p>
+      <a href="#kurser" class="btn btn-primary">Se kurser</a>
+    </div>
+  </header>
+
+  <!-- Om mig -->
+  <section class="section" id="om">
+    <div class="container">
+      <h2 class="section-title">Om mig</h2>
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="image-placeholder">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#e8e0d8" rx="12"/>
+              <circle cx="100" cy="80" r="35" fill="#c9b8a8"/>
+              <ellipse cx="100" cy="170" rx="55" ry="45" fill="#c9b8a8"/>
+            </svg>
+            <span>Ditt foto här</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>Hej! Jag är konstnären bakom CF Art. Måleriet har alltid varit mitt sätt att uttrycka känslor, berättelser och det vackra i vardagen.</p>
+          <p>Med penseln i handen skapar jag verk i olika tekniker — akryl, olja och akvarell. Varje tavla bär på en egen historia och en känsla jag vill dela med dig.</p>
+          <p>Förutom mitt eget skapande brinner jag för att lära ut konsten att måla. Mina kurser passar alla — från nybörjare till mer erfarna som vill utvecklas vidare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galleri -->
+  <section class="section section-alt" id="galleri">
+    <div class="container">
+      <h2 class="section-title">Galleri</h2>
+      <p class="section-subtitle">Ett urval av mina verk</p>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-gallery>
+          <div class="gallery-placeholder" style="background-color: #d4a574;">
+            <span>Verk 1</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-gallery>
+          <div class="gallery-placeholder" style="background-color: #8ba898;">
+            <span>Verk 2</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-gallery>
+          <div class="gallery-placeholder" style="background-color: #a0b4c8;">
+            <span>Verk 3</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-gallery>
+          <div class="gallery-placeholder" style="background-color: #c8a0a0;">
+            <span>Verk 4</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-gallery>
+          <div class="gallery-placeholder" style="background-color: #b8c4a0;">
+            <span>Verk 5</span>
+          </div>
+        </div>
+        <div class="gallery-item" data-gallery>
+          <div class="gallery-placeholder" style="background-color: #c4b0d4;">
+            <span>Verk 6</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Stäng">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <!-- Omdömen -->
+  <section class="section" id="omdomen">
+    <div class="container">
+      <h2 class="section-title">Omdömen</h2>
+      <p class="section-subtitle">Vad mina elever säger</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p>En fantastisk upplevelse! Jag hade aldrig målat förut men kände mig trygg och inspirerad från första penseldraget. Rekommenderas varmt!</p>
+          <div class="testimonial-author">
+            <strong>Anna L.</strong>
+            <span>Elev, Nybörjarkurs</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p>Kurserna har hjälpt mig att hitta mitt kreativa uttryck. Undervisningen är tydlig, personlig och alltid uppmuntrande. Jag ser fram emot varje tillfälle!</p>
+          <div class="testimonial-author">
+            <strong>Erik S.</strong>
+            <span>Elev, Akvarellworkshop</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p>Som erfaren hobbyartist fick jag nya perspektiv och tekniker jag inte kände till. Oljekursen var precis den utmaning jag behövde.</p>
+          <div class="testimonial-author">
+            <strong>Maria K.</strong>
+            <span>Elev, Oljemåleri</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kurser -->
+  <section class="section section-alt" id="kurser">
+    <div class="container">
+      <h2 class="section-title">Kurser</h2>
+      <p class="section-subtitle">Lär dig måla — kurser för alla nivåer</p>
+      <div class="courses-grid">
+
+        <div class="course-card">
+          <div class="course-icon">🎨</div>
+          <h3>Nybörjarkurs i akryl</h3>
+          <p>Perfekt för dig som aldrig målat förut. Lär dig grunderna i akrylmåleri i en avslappnad och kreativ miljö.</p>
+          <div class="course-details">
+            <span class="course-info">📅 Lördagar, 10:00–13:00</span>
+            <span class="course-info">💰 1 500 kr / tillfälle</span>
+          </div>
+          <a href="#kontakt" class="btn btn-secondary">Boka plats</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🖌️</div>
+          <h3>Akvarellworkshop</h3>
+          <p>Utforska akvarellens vackra transparens. Lär dig tekniker för att skapa ljusa och uttrycksfulla verk.</p>
+          <div class="course-details">
+            <span class="course-info">📅 Söndagar, 11:00–14:00</span>
+            <span class="course-info">💰 1 800 kr / tillfälle</span>
+          </div>
+          <a href="#kontakt" class="btn btn-secondary">Boka plats</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🖼️</div>
+          <h3>Fortsättningskurs — Oljemåleri</h3>
+          <p>För dig med lite erfarenhet som vill fördjupa dig i oljemåleriets rika texturer och färgdjup.</p>
+          <div class="course-details">
+            <span class="course-info">📅 Onsdagar, 18:00–21:00</span>
+            <span class="course-info">💰 2 000 kr / tillfälle</span>
+          </div>
+          <a href="#kontakt" class="btn btn-secondary">Boka plats</a>
+        </div>
+
+      </div>
+
+      <!-- Embedded Calendar -->
+      <div class="calendar-section">
+        <h3>Lediga tider</h3>
+        <p>Se tillgängliga datum och boka direkt:</p>
+        <div class="calendar-embed">
+          <!--
+            INSTRUKTION: Byt ut src-länken nedan mot din egen Google Calendar-länk.
+            1. Gå till Google Calendar → Inställningar → din kalender
+            2. Scrolla ned till "Integrera kalender"
+            3. Kopiera "Bädda in kod" eller "Offentlig URL till denna kalender"
+            4. Ersätt src="..." nedan med din URL
+          -->
+          <iframe
+            src="https://calendar.google.com/calendar/embed?src=sv.swedish%23holiday%40group.v.calendar.google.com&ctz=Europe%2FStockholm&bgcolor=%23ffffff&color=%23c96b4f"
+            style="border: 0"
+            width="100%"
+            height="500"
+            frameborder="0"
+            scrolling="no"
+            title="Kurskalender"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Priser -->
+  <section class="section" id="priser">
+    <div class="container">
+      <h2 class="section-title">Priser</h2>
+      <p class="section-subtitle">Välj det upplägg som passar dig bäst</p>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <h3>Enstaka tillfälle</h3>
+          <div class="pricing-price">
+            <span class="price-amount">1 500</span>
+            <span class="price-unit">kr</span>
+          </div>
+          <ul class="pricing-features">
+            <li>Ett kurstillfälle (3 timmar)</li>
+            <li>Material ingår</li>
+            <li>Fika ingår</li>
+            <li>Ta med din tavla hem</li>
+          </ul>
+          <a href="#kontakt" class="btn btn-secondary">Boka</a>
+        </div>
+
+        <div class="pricing-card pricing-featured">
+          <div class="pricing-badge">Populärast</div>
+          <h3>5-kort</h3>
+          <div class="pricing-price">
+            <span class="price-amount">6 500</span>
+            <span class="price-unit">kr</span>
+          </div>
+          <p class="pricing-savings">Spara 1 000 kr</p>
+          <ul class="pricing-features">
+            <li>5 kurstillfällen</li>
+            <li>Material ingår</li>
+            <li>Fika ingår</li>
+            <li>Ta med dina tavlor hem</li>
+            <li>Gäller 6 månader</li>
+          </ul>
+          <a href="#kontakt" class="btn btn-primary">Boka</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>10-kort</h3>
+          <div class="pricing-price">
+            <span class="price-amount">11 000</span>
+            <span class="price-unit">kr</span>
+          </div>
+          <p class="pricing-savings">Spara 4 000 kr</p>
+          <ul class="pricing-features">
+            <li>10 kurstillfällen</li>
+            <li>Material ingår</li>
+            <li>Fika ingår</li>
+            <li>Ta med dina tavlor hem</li>
+            <li>Gäller 12 månader</li>
+            <li>Personlig uppföljning</li>
+          </ul>
+          <a href="#kontakt" class="btn btn-secondary">Boka</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <h2 class="section-title">Vanliga frågor</h2>
+      <p class="section-subtitle">Svar på det du undrar över</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Behöver jag ha erfarenhet av måleri?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Nej, absolut inte! Mina kurser passar alla nivåer. Nybörjarkursen är speciellt utformad för dig som aldrig hållit i en pensel förut. Du får all vägledning du behöver.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Behöver jag ta med eget material?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Nej, allt material ingår i kursavgiften — färger, penslar, dukar och förkläden. Du behöver bara ta med dig själv och din kreativitet!</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Hur stor är grupperna?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Jag håller grupperna små — max 8 deltagare per tillfälle. Det gör att jag kan ge personlig handledning och att alla får den uppmärksamhet de behöver.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Kan jag avboka eller omboka?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Ja, du kan avboka eller omboka kostnadsfritt senast 48 timmar innan kurstillfället. Vid senare avbokning debiteras hela avgiften.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Var hålls kurserna?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Kurserna hålls i min ateljé i Stockholm. Exakt adress och vägbeskrivning skickas via e-post efter bokning.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Finns det åldersgräns?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Mina kurser riktar sig till vuxna (16+). Yngre deltagare är välkomna i sällskap med en vuxen. Kontakta mig gärna om du har frågor!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nyheter -->
+  <section class="section" id="nyheter">
+    <div class="container">
+      <h2 class="section-title">Nyheter</h2>
+      <p class="section-subtitle">Senaste nytt från ateljén</p>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-date">15 mars 2026</div>
+          <h3>Nya vårkurser — nu öppna för bokning!</h3>
+          <p>Våren är här och med den kommer nya kurstillfällen. I år erbjuder jag en helt ny workshop i akvarell utomhus. Perfekt för dig som vill fånga vårens ljus och färger.</p>
+          <a href="#" class="blog-link">Läs mer &rarr;</a>
+        </article>
+        <article class="blog-card">
+          <div class="blog-date">2 februari 2026</div>
+          <h3>Utställning på Galleri Kontrast</h3>
+          <p>Jag är stolt att meddela att mina senaste verk ställs ut på Galleri Kontrast under hela mars. Välkommen på vernissage den 5 mars kl 18:00!</p>
+          <a href="#" class="blog-link">Läs mer &rarr;</a>
+        </article>
+        <article class="blog-card">
+          <div class="blog-date">10 januari 2026</div>
+          <h3>Tips: Så väljer du rätt penslar</h3>
+          <p>Att välja penslar kan vara överväldigande. Här delar jag med mig av mina bästa tips för att hitta rätt penslar oavsett om du målar i akryl, olja eller akvarell.</p>
+          <a href="#" class="blog-link">Läs mer &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section class="section section-alt" id="kontakt">
+    <div class="container">
+      <h2 class="section-title">Kontakt</h2>
+      <p class="section-subtitle">Har du frågor eller vill boka? Hör av dig!</p>
+      <div class="contact-grid">
+        <form class="contact-form" action="mailto:din-email@exempel.se" method="POST" enctype="text/plain">
+          <div class="form-group">
+            <label for="name">Namn</label>
+            <input type="text" id="name" name="name" placeholder="Ditt namn" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-post</label>
+            <input type="email" id="email" name="email" placeholder="din@email.se" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Meddelande</label>
+            <textarea id="message" name="message" rows="5" placeholder="Skriv ditt meddelande här..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Skicka</button>
+        </form>
+        <div class="contact-info">
+          <h3>Övrig info</h3>
+          <p>Du kan även nå mig via sociala medier:</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
+            </a>
+          </div>
+          <div class="contact-detail">
+            <p>📧 din-email@exempel.se</p>
+            <p>📍 Stockholm, Sverige</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-logo">CF Art</p>
+        <nav class="footer-nav">
+          <a href="#om">Om mig</a>
+          <a href="#galleri">Galleri</a>
+          <a href="#kurser">Kurser</a>
+          <a href="#priser">Priser</a>
+          <a href="#faq">FAQ</a>
+          <a href="#nyheter">Nyheter</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 CF Art. Alla rättigheter förbehållna.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          var navHeight = document.getElementById('navbar').offsetHeight;
+          var targetPos = target.getBoundingClientRect().top + window.scrollY - navHeight;
+          window.scrollTo({ top: targetPos, behavior: 'smooth' });
+        }
+        document.getElementById('navLinks').classList.remove('active');
+        document.getElementById('navToggle').classList.remove('active');
+      });
+    });
+
+    // Mobile nav toggle
+    document.getElementById('navToggle').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('active');
+      this.classList.toggle('active');
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+      var navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Lightbox using safe DOM methods
+    var lightbox = document.getElementById('lightbox');
+    var lightboxContent = document.getElementById('lightboxContent');
+
+    document.querySelectorAll('[data-gallery]').forEach(function(item) {
+      item.addEventListener('click', function() {
+        var placeholder = this.querySelector('.gallery-placeholder');
+        // Clear previous content safely
+        while (lightboxContent.firstChild) {
+          lightboxContent.removeChild(lightboxContent.firstChild);
+        }
+        var clone = placeholder.cloneNode(true);
+        clone.style.width = '80vw';
+        clone.style.maxWidth = '700px';
+        clone.style.height = '60vh';
+        clone.style.maxHeight = '500px';
+        clone.style.borderRadius = '12px';
+        lightboxContent.appendChild(clone);
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    lightbox.addEventListener('click', function(e) {
+      if (e.target === lightbox || e.target.classList.contains('lightbox-close')) {
+        closeLightbox();
+      }
+    });
+
+    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeLightbox();
+      }
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(function(button) {
+      button.addEventListener('click', function() {
+        var item = this.parentElement;
+        var isActive = item.classList.contains('active');
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(function(i) {
+          i.classList.remove('active');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        // Open clicked (if it wasn't already open)
+        if (!isActive) {
+          item.classList.add('active');
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Fade-in on scroll
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.section').forEach(function(section) {
+      section.classList.add('fade-in');
+      observer.observe(section);
+    });
+  </script>
+
+</body>
+</html>
